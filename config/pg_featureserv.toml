@@ -1,0 +1,11 @@
+[Server]
+HttpHost = "127.0.0.1"
+HttpPort = 9000
+AssetsPath = "./config/assets"
+
+[Database]
+FunctionIncludes = ["postgisftw"]
+TableExcludes = ["public.stations"]
+
+[Website]
+BasemapUrl = "https://tile.openstreetmap.org/{z}/{x}/{y}.png"

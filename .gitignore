@@ -1,0 +1,7 @@
+.local/
+.DS_Store
+
+/runtime/
+/data/raw/
+/data/taihu_stations.csv
+/data/taihu_water_quality.csv
